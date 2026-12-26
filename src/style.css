@@ -1,0 +1,51 @@
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#000;overflow:hidden;overscroll-behavior:none}
+/* SF Pro is taken by its exact name; on iPhone and Mac it is the system font. */
+@font-face{font-family:TG;font-weight:400;src:local('SFProText-Regular'),local('SF Pro Text Regular'),local('SFProDisplay-Regular'),local('SF Pro Display Regular')}
+@font-face{font-family:TG;font-weight:500;src:local('SFProText-Medium'),local('SF Pro Text Medium'),local('SFProDisplay-Medium'),local('SF Pro Display Medium')}
+@font-face{font-family:TG;font-weight:600;src:local('SFProText-Semibold'),local('SF Pro Text Semibold'),local('SFProDisplay-Semibold'),local('SF Pro Display Semibold')}
+body{font-family:TG,-apple-system,BlinkMacSystemFont,Inter,Roboto,'Segoe UI',sans-serif;color:#fff;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;user-select:none;-webkit-user-select:none}
+.apple *{letter-spacing:normal!important}
+b,i,s,u,em{font-weight:inherit;font-style:normal;text-decoration:none}
+#stage{position:absolute;inset:0;overflow:hidden}
+#phone{position:absolute;left:50%;top:50%;margin:-437px 0 0 -201px;width:402px;height:874px;overflow:hidden;background:#000;touch-action:none;transform-origin:50% 50%}
+body.framed{background:#0b0c0e}
+.framed #phone{border-radius:62px;box-shadow:0 0 0 11px #0b0b0d,0 0 0 12.5px #6d6d72}
+#phone>*,.screen>*{position:absolute;left:0;top:0}
+.screen{width:402px;height:874px;overflow:hidden;background:#000}
+.list{isolation:isolate}
+.row{position:absolute;left:0;top:0;width:402px;height:76px}
+.row>*{position:absolute}
+.row .name{left:86px;top:8px;font-size:16px;line-height:21px;font-weight:600;letter-spacing:.05px;white-space:nowrap;transform-origin:0 50%}
+.row .note{left:86px;top:29px;width:250px;font-size:15px;line-height:19px;color:#8d8e93;letter-spacing:.02px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .when{right:16px;top:10px;font-size:14px;line-height:18px;color:#8d8e93;font-variant-numeric:tabular-nums}
+.row .count{right:16px;top:43px;min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:#55565c;text-align:center;font-size:12.5px;line-height:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.row .count.own{background:#3e88f7}
+.row .line{left:86px;top:75.5px;width:316px;height:.5px;background:#5454588c}
+.row .back{inset:0;background:#000}
+.row .fold{right:16px;top:10px;width:18px;height:18px}
+.pic{position:absolute;left:0;top:0;width:60px;height:60px;border-radius:50%;background-size:cover;background-position:50% 50%;box-shadow:0 0 0 2.5px #000;display:grid;place-items:center;font-size:25px;font-weight:600;letter-spacing:.3px;transform-origin:50% 50%}
+.head{width:402px;height:162px;background:linear-gradient(#000 94%,#0000);pointer-events:none}
+.head .big{position:absolute;left:0;right:0;top:71px;text-align:center;font-size:18px;line-height:24px;font-weight:600;letter-spacing:.1px}
+.head .find{position:absolute;left:16px;top:114px;width:370px;height:38px;border-radius:19px;background:#1c1c1e;text-align:center;font-size:16px;line-height:38px;color:#8d8e93}
+.foot{width:402px;height:130px;top:auto!important;bottom:0;background:linear-gradient(#0000,#0000008c 60%);pointer-events:none}
+.tab{position:absolute;top:0;height:62px;width:83px;display:grid;justify-items:center;align-content:start;padding-top:7px;color:#fff}
+.tab svg{display:block;width:30px;height:30px}
+.tab b{font-size:10.5px;line-height:13px;font-weight:500;letter-spacing:.1px;margin-top:4px}
+.tab.on{color:#3e88f7}
+.tab u{position:absolute;left:46px;top:5px;min-width:18px;height:18px;border-radius:9px;background:#ff4245;color:#fff;font-size:12.5px;line-height:18px;text-align:center;font-weight:500;padding:0 5px}
+.edit{font-size:17px;letter-spacing:.1px}
+.glass{position:absolute;left:0;top:0;pointer-events:none}
+.glass>*{position:absolute;left:0;top:0;width:100%;height:100%}
+.glass-art{overflow:visible}
+.label{pointer-events:none;display:grid;place-items:center}
+.label svg{display:block}
+.title{text-align:center;font-size:17px;line-height:20px;font-weight:600;letter-spacing:.25px;align-content:center;height:44px;white-space:nowrap}
+.title small{display:block;font-size:13px;line-height:15px;font-weight:400;letter-spacing:.1px;color:#3e88f7}
+.face{width:38px;height:38px;pointer-events:none}
+.hint{font-size:17px;line-height:40px;letter-spacing:.02px;color:#ffffff7a;pointer-events:none}
+.avatar{border-radius:50%;background-size:cover;background-position:50% 50%;overflow:hidden}
+.clock{left:0;width:140px;top:22px!important;text-align:center;font-size:17px;font-weight:600;letter-spacing:.2px;pointer-events:none}
+.system{left:0;top:0;width:402px;height:62px;pointer-events:none}
+.island{left:138px!important;top:14px!important;width:126px;height:37px;border-radius:18.5px;background:#000;pointer-events:none}
+.film #phone,.film .screen{overflow:visible}.film .head,.film .foot,.film .screen{width:482px}
